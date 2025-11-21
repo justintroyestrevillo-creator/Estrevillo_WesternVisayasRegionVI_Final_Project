@@ -1,0 +1,409 @@
+/* ===========================
+   GLOBAL STYLES
+=========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  background-color: #004d40;
+  color: white;
+}
+
+/* ===========================
+   NAVIGATION MENU
+=========================== */
+nav {
+  background-color: #004d40;
+  padding: 15px 0;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 20px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffcc80;
+}
+
+/* ===========================
+   HERO SECTION (WELCOME)
+=========================== */
+.hero {
+  background: url('sea.webp') no-repeat center center/cover;
+  color: white;
+  text-align: left; /* Change to center or right if needed */
+  padding: 120px 80px;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.4); /* overlay for better contrast */
+  z-index: 0;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+  position: relative;
+  z-index: 1;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  max-width: 600px;
+  position: relative;
+  z-index: 1;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+}
+
+/* ===========================
+   HEADINGS & TEXT
+=========================== */
+h1, h2, h3 {
+  color: white;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 2rem;
+  border-left: 6px solid #ffcc80;
+  
+  padding-left: 10px;
+}
+
+h3 {
+  font-size: 1.4rem;
+  margin-top: 15px;
+}
+
+p {
+  font-size: 1rem;
+  color: white;
+  margin-bottom: 15px;
+}
+
+/* ===========================
+   GALLERY
+=========================== */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  padding: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.gallery-item {
+  text-align: center;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(22, 140, 11, 0.2);
+}
+.gallery-item p {
+  margin-top: 8px;
+  font-weight: bold;
+  color: white;
+}
+
+
+.transition: transform 0.3s;{ 
+}+
+
+
+.gallery-item img:hover {
+  transform: scale(1.05);
+}
+/* ===========================
+   TABLE (Itinerary)
+=========================== */
+table {
+  border-collapse: collapse;
+  width: 90%;
+  margin: 20px auto;
+  font-size: 1rem;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #004d40;
+  color: white;
+}
+
+/* ===========================
+   LISTS (Activities, Tips)
+=========================== */
+ul {
+  list-style-type: disc;
+  margin-left: 40px;
+  margin-bottom: 20px;
+}
+
+
+
+/* ===========================
+   FOOTER
+=========================== */
+footer {
+  background-color: #004d40;
+  color: white;
+  text-align: center;
+  padding: 20px 10px;
+  font-size: 0.9rem;
+  margin-top: 40px;
+  letter-spacing: 0.3px;
+}
+/* ===========================
+   DESTINATIONS PAGE
+=========================== */
+.destination {
+  margin-bottom: 50px;
+}
+
+.dest-images {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin: 15px 0;
+}
+
+.dest-images img {
+  width: 48%;
+  border-radius: 10px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.dest-images img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+/* ====== Plan Your Trip Page ====== */
+table {
+  width: 90%;
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+
+table, th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+form {
+  max-width: 500px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+}
+
+input, textarea {
+  margin: 5px 0;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  background: #008CBA;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0078A6;
+}
+
+
+.activities-page {
+  background: linear-gradient(120deg, #004d40, #00695c);
+  padding-bottom: 40px;
+}
+
+.activities-title {
+  text-align: center;
+  font-size: 3rem;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  color: #ffcc80;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+}
+
+/* Category Card Style */
+.category {
+  background: rgba(255, 255, 255, 0.08);
+  border-left: 6px solid #ffcc80;
+  border-radius: 12px;
+  padding: 25px 30px;
+  margin: 25px auto;
+  width: 85%;
+  backdrop-filter: blur(5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.category:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.4);
+}
+
+/* Headings */
+.category h2 {
+  color: #ffcc80;
+  margin-bottom: 15px;
+  font-size: 1.9rem;
+}
+
+/* Bullet styling */
+.category ul li {
+  margin-bottom: 12px;
+  padding-left: 10px;
+  font-size: 1.1rem;
+  position: relative;
+  line-height: 1.6;
+}
+
+/* Custom bullet icon */
+.category ul li::before {
+  content: "•";
+  color: #ffcc80;
+  font-size: 1.6rem;
+  position: absolute;
+  left: -15px;
+  top: -2px;
+}
+
+/* =========================================
+   HISTORY PAGE UNIQUE DESIGN
+========================================= */
+
+.history-page {
+  background: linear-gradient(120deg, #004d40, #00695c);
+  color: white;
+  padding-bottom: 50px;
+}
+
+/* Title */
+.history-title {
+  text-align: center;
+  font-size: 3rem;
+  margin-top: 40px;
+  margin-bottom: 10px;
+  color: #ffcc80;
+  letter-spacing: 3px;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+/* Main section layout */
+.history-section {
+  padding: 50px 30px;
+}
+
+.history-container {
+  display: flex;
+  gap: 60px;
+  justify-content: center;
+  width: 90%;
+  margin: auto;
+  padding: 30px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(6px);
+  border-radius: 20px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.history-container:hover {
+  transform: scale(1.015);
+  box-shadow: 0 10px 22px rgba(0,0,0,0.4);
+}
+
+/* Text Section */
+.history-text {
+  width: 60%;
+  line-height: 1.8;
+}
+
+.history-text h2 {
+  font-size: 2.2rem;
+  color: #ffcc80;
+  margin-bottom: 20px;
+  border-left: 6px solid #ffcc80;
+  padding-left: 12px;
+}
+
+.history-text p {
+  margin-bottom: 18px;
+  font-size: 1.1rem;
+}
+
+/* Image Section */
+.history-images {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.history-images img {
+  width: 100%;
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.history-images img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.5);
+}
+
+/* Mobile Friendly */
+@media (max-width: 900px) {
+  .history-container {
+    flex-direction: column;
+    gap: 30px;
+  }
+  
+  .history-text, 
+  .history-images {
+    width: 100%;
+  }
+
+  .history-title {
+    font-size: 2.3rem;
+  }
+}
